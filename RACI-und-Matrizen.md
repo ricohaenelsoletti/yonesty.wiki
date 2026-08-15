@@ -1,5 +1,3 @@
-# RACI und Matrizen
-
 Matrizen helfen dir, Zusammenhänge schnell zu erkennen. Die RACI-Matrix zeigt, welche Rollen an Prozessen beteiligt sind und welche Art von Verantwortung sie übernehmen. R steht für Responsible, A für Accountable, C für Consulted und I für Informed. Weitere Matrizen zeigen zum Beispiel Beziehungen zwischen Rollen und Personen oder zwischen Rollen und Fähigkeiten.
 
 Nutze Matrizen, wenn du Lücken, Doppelverantwortungen oder Entwicklungsbedarfe sichtbar machen möchtest. Filter und Suche helfen dir, auch größere Organisationen übersichtlich zu betrachten.
@@ -19,8 +17,4 @@ Matrizen können sehr umfangreich werden, wenn noch keine Filter gesetzt sind. N
 
 Konkret zeigen Matrizen vorhandene Verknüpfungen, zum Beispiel zwischen Prozessen und Rollen, Rollen und Personen oder Rollen und Fähigkeiten. Nutzer arbeiten hier vor allem mit Suche, Filter, Legende, Ansicht und Export. Wenn eine Matrix falsch wirkt, liegt die Ursache meist in den zugrunde liegenden Daten, etwa fehlenden Rollen-, Prozess- oder Fähigkeitszuordnungen.
 
-# Suche, Filter, Teilen und Export
 
-Suche und Filter helfen dir, in großen Datenmengen schnell die relevanten Informationen zu finden. Je nach Bereich kannst du nach Rollen, Personen, Prozessen, Zielen, Fähigkeiten oder Status filtern. Exporte und Teilen-Funktionen unterstützen dich dabei, Inhalte aus yonesty gezielt weiterzugeben, zum Beispiel als PDF oder per E-Mail.
-
-[Screenshot einfügen: Filterleiste, Teilen-Dialog oder PDF-Export der Hammer & Nagel GmbH. Bildunterschrift: Beispiel aus dem Demo-Unternehmen Hammer & Nagel GmbH: Suche, Filter und Export helfen dabei, Informationen gezielt einzugrenzen und weiterzugeben.]
