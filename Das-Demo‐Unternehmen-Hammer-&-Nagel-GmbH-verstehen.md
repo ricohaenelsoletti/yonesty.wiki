@@ -1,4 +1,6 @@
-Die Hammer & Nagel GmbH ist ein fiktives Praxisbeispiel für ein international tätiges Unternehmen aus der Verbindungstechnik. Das Unternehmen entwickelt robuste, zuverlässige und einfach anwendbare Lösungen – von klassischen Schrauben, Dichtungen und Ventilen bis hin zu modernen Klebe-, Klemm-, Löt-, Schweiß- und Magnettechnologien. Der Leitsatz lautet: „GLUE – verbinden, was zusammengehört.“
+Die Hammer & Nagel GmbH ist ein fiktives Praxisbeispiel für ein international tätiges Unternehmen aus der Verbindungstechnik. Das Unternehmen entwickelt robuste, zuverlässige und einfach anwendbare Lösungen – von klassischen Schrauben, Dichtungen und Ventilen bis hin zu modernen Klebe-, Klemm-, Löt-, Schweiß- und Magnettechnologien. 
+
+> **Der Leitsatz lautet: „GLUE – verbinden, was zusammengehört.“**
 
 Das Demo-Unternehmen zeigt typische Herausforderungen einer Organisation im Wandel: interne Digitalisierungslücken, verzögerte Innovationsprojekte, Investitionsbedarf in Maschinenkapazitäten, steigende Materialkosten, Nachhaltigkeitsanforderungen sowie eine noch begrenzte Marktdurchdringung. Gleichzeitig möchte Hammer & Nagel seine hohe Produktqualität halten und die eigene Transformation aktiv gestalten.
 
