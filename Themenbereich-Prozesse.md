@@ -69,6 +69,22 @@ Damit aus einem Prozess echte Verantwortung entsteht, verbindest du ihn mit Roll
 
 Je nach Nutzung deiner Organisation kannst du Prozesse mit weiteren Elementen verbinden. Ziele zeigen, welche Verbesserungen oder Ergebnisse mit einem Prozess verbunden sind. Anwendungen zeigen, welche Systeme im Prozess genutzt werden. Beschreibungen, Links oder Schlagwörter helfen dabei, den Prozess später schneller zu finden und besser zu verstehen.
 
+Wenn du einen Prozess mit Zielen verbindest, sollten die Ziele möglichst konkret und messbar formuliert sein. So wird sichtbar, ob sich ein Prozess tatsächlich verbessert. Gute Prozessziele enthalten bereits im Zieltext, was erreicht werden soll und woran der Fortschritt gemessen wird.
+
+Beispiele für konkrete Prozessziele:
+
+> - Fehlerquote im Fertigungsprozess bis Ende 2026 von 3 % auf unter 1,5 % reduzieren.
+>   KPI: Fehlerquote in Prozent
+> - Anzahl der Kundenbesuche im Vertrieb (Prozess: Bestandskundenbesuche durchführen) auf mindestens 40 Besuche pro Monat erhöhen.
+>   KPI: Anzahl Kundenbesuche pro Monat
+> - First-Time-Right-Quote im Fertigungsprozess auf mindestens 95 % steigern.
+>   KPI: First-Time-Right-Quote in Prozent
+> - Anzahl der Feedbackgespräche je Team auf mindestens 2 Gespräche pro Mitarbeitendem und Jahr erhöhen.  
+>   KPI: Anzahl Feedbackgespräche pro Team und Jahr
+> - Rüstzeiten im Fertigungsprozess bis Ende 2026 um 15 % reduzieren. 
+>   KPI: Rüstzeit in Minuten oder Prozent
+
+
 ### 7. Struktur prüfen
 
 - Ist jeder Prozess einer passenden Prozessgruppe zugeordnet?
