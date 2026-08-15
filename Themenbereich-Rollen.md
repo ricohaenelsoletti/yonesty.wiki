@@ -31,3 +31,5 @@ Konkret arbeitest du bei Rollen vor allem mit Name, Beschreibung, Status, organi
 ## Endnutzer-Anleitung: Rollen verstehen
 
 Wenn du eine Rolle öffnest, prüfe zuerst den Namen, die Beschreibung und die verbundenen Prozesse. Achte darauf, ob du selbst dieser Rolle zugeordnet bist und welche Verantwortung daraus entsteht. Die Rolle hilft dir zu verstehen, was von dir erwartet wird, mit welchen Prozessen du verbunden bist und welche Fähigkeiten oder Aktivitäten für deine Entwicklung relevant sein können.
+
+
