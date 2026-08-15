@@ -11,7 +11,7 @@
 - [Getting Started: Typische Startpfade](https://github.com/ricohaenelsoletti/yonesty/wiki/Getting-Started:-Typische-Startpfade)
 - [Starte mit deiner Rolle und typischen Use Cases](Starte-mit-deiner-Rolle-und-typischen-Use-Cases)
 - [Wichtige Begriffe](Wichtige-Begriffe)
-- [Überblick: Welche Rolle übernimmt welche Aufgaben?](Ueberblick-Welche-Rolle-uebernimmt-welche-Aufgaben)
+- [Überblick: Welche Rolle übernimmt welche Aufgaben?](https://github.com/ricohaenelsoletti/yonesty/wiki/%C3%9Cberblick:-Welche-Rolle-%C3%BCbernimmt-welche-Aufgaben%3F)
 
 ## Funktionsbereiche
 
