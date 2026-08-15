@@ -2,8 +2,7 @@
 
 ## Einstieg
 
-- [Willkommen bei yonesty](Willkommen-bei-yonesty)
-- [Der yonesty-Kreislauf](Der-yonesty-Kreislauf)
+- [Home Seite](home)
 - [Das Demo-Unternehmen Hammer & Nagel GmbH verstehen](Das-Demo-Unternehmen-Hammer-und-Nagel-GmbH-verstehen)
 
 ## Produkt verstehen
