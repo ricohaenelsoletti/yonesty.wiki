@@ -1,6 +1,6 @@
 Diese Dokumentation führt dich zuerst über deine Rolle. Deine Rollenbezeichnung kann in deiner Organisation anders lauten. Entscheidend ist, welche Verantwortung du in yonesty übernimmst. Wähle den Einstieg, der am besten zu deiner Arbeit passt. Danach zeigt dir die Verantwortlichkeitsmatrix, welche Aufgaben typischerweise zu welchen Feature-Gruppen gehören.
 
-### Anleitung für Anwender
+# Anleitung für Anwender
 
 Als Anwender nutzt du yonesty vor allem, um deine eigene Arbeit, deine Verantwortung und deine nächsten Schritte besser zu verstehen. Deine typischen Verantwortlichkeiten sind: eigene Rollen lesen, eigene Ziele verstehen, Feedback geben oder beantworten, Aktivitäten bearbeiten und bei Bedarf Prozesse lesen, die mit deiner Rolle verbunden sind.
 
@@ -13,7 +13,7 @@ Als Anwender nutzt du yonesty vor allem, um deine eigene Arbeit, deine Verantwor
 5. Verfolge deine Aktivitäten, für die du verantwortlich bist und die du mit deinem Teamleiter im Feedbackgespräch besprochen hast. Den Status änderst du nicht allein, sondern gemeinsam mit deinem Teamleiter. Fortschritte können gemeinsam gewürdigt und gefeiert werden. Wenn es Schwierigkeiten gibt, könnt ihr die Aktivität gemeinsam anpassen, verschieben oder neu ausrichten.
 6. Nutze YONA, um Begriffe, Zusammenhänge oder nächste Schritte schneller zu verstehen.
 
-### Anleitung für Teamleiter
+# Anleitung für Teamleiter
 
 Als Teamleiter nutzt du yonesty, um Verantwortung, Ziele, Entwicklung und nächste Schritte im Team sichtbar zu machen. Typische Verantwortlichkeiten sind: Teamrollen pflegen, Teamziele anlegen und verfolgen, Feedbackgespräche vorbereiten, Aktivitäten ableiten sowie Fähigkeiten und Erwartungen im Team besprechen.
 
@@ -26,7 +26,7 @@ Als Teamleiter nutzt du yonesty, um Verantwortung, Ziele, Entwicklung und nächs
 5. Leite aus Feedback konkrete Aktivitäten ab und verfolge deren Status.
 6. Nutze YONA, um Rollenbeschreibungen, Feedbackfragen oder Aktivitäten klarer zu formulieren.
 
-### Anleitung für Manager und Organisationsverantwortliche
+# Anleitung für Manager und Organisationsverantwortliche
 
 Als Manager oder Organisationsverantwortlicher nutzt du yonesty für Überblick, Steuerung und Wirkung. Typische Verantwortlichkeiten sind: Zielsysteme prüfen, Verantwortlichkeiten verstehen, RACI- und Matrixansichten nutzen, Handlungsfelder erkennen und Entscheidungen auf Basis transparenter Organisationsdaten vorbereiten.
 
@@ -38,7 +38,7 @@ Als Manager oder Organisationsverantwortlicher nutzt du yonesty für Überblick,
 4. Analysiere Fortschritt, Wirkung und offene Handlungsfelder.
 5. Nutze YONA, um Zusammenfassungen, Fragen zur Zielerreichung oder Hinweise auf Strukturthemen zu erhalten.
 
-### Anleitung für HR- und People-Verantwortliche
+# Anleitung für HR- und People-Verantwortliche
 
 Als HR- oder People-Verantwortlicher gestaltest du die Entwicklungslogik der Organisation. Typische Verantwortlichkeiten sind: Fähigkeiten und Erwartungen pflegen, Feedbackvorlagen gestalten, Aktivitäten und Aktivitätsvorlagen strukturieren, Weiterbildungs- und Entwicklungsmaßnahmen unterstützen und Teamleiter bei Feedback- und Entwicklungsprozessen begleiten.
 
@@ -51,7 +51,7 @@ Als HR- oder People-Verantwortlicher gestaltest du die Entwicklungslogik der Org
 5. Prüfe regelmäßig, ob Vorlagen und Entwicklungslogik noch zur Organisation passen.
 6. Nutze YONA, um Feedbackfragen, Entwicklungsschritte und Lernaktivitäten vorzubereiten.
 
-### Anleitung für Prozessverantwortliche
+# Anleitung für Prozessverantwortliche
 
 Als Prozessverantwortlicher denkst du entlang der Wertschöpfung und nicht nur entlang einzelner Abteilungen. Typische Verantwortlichkeiten sind: Prozesskategorien, Prozessgruppen und Prozesse pflegen, Prozesse verständlich beschreiben, Rollen und Verantwortlichkeiten verbinden, Anwendungen oder Ziele zuordnen und Prozessinformationen aktuell halten.
 
@@ -64,7 +64,7 @@ Als Prozessverantwortlicher denkst du entlang der Wertschöpfung und nicht nur e
 5. Nutze RACI und Matrizen, um Lücken oder unklare Verantwortlichkeiten zu erkennen.
 6. Nutze YONA, um Prozessbeschreibungen zu verbessern oder Fragen zur Prozesslandschaft zu beantworten.
 
-### Anleitung für Administratoren
+# Anleitung für Administratoren
 
 Als Administrator sorgst du dafür, dass yonesty technisch und fachlich sauber nutzbar ist. Typische Verantwortlichkeiten sind: Organisationen, Personen, Teams, Stammdaten, Benutzerrechte, Sichtbarkeit, Grundeinstellungen, Authentifizierung und technische Rahmenbedingungen verwalten.
 
