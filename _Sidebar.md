@@ -3,7 +3,7 @@
 ## Einstieg
 
 - [Home Seite](home)
-- [Das Demo-Unternehmen Hammer & Nagel GmbH verstehen](Das-Demo-Unternehmen-Hammer-und-Nagel-GmbH-verstehen)
+- [Das Demo-Unternehmen Hammer und Nagel GmbH verstehen](Das-Demo‐Unternehmen-Hammer-&-Nagel-GmbH-verstehen)
 
 ## Produkt verstehen
 
