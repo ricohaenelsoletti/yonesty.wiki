@@ -15,20 +15,20 @@
 
 ## Funktionsbereiche
 
-- [Rollen verstehen und nutzen](Rollen-verstehen-und-nutzen)
-- [Prozesse, Prozessgruppen und Prozesskategorien](Prozesse-Prozessgruppen-und-Prozesskategorien)
-- [Ziele-Management](Ziele-Management)
-- [Fähigkeiten, Erwartungen und Gefühle](Faehigkeiten-Erwartungen-und-Gefuehle)
-- [Feedbackgespräche](Feedbackgespraeche)
-- [Aktivitäten und Your Next Steps](Aktivitaeten-und-Your-Next-Steps)
+- [Rollen verstehen und nutzen](Themenbereich-Rollen)
+- [Prozesse, Prozessgruppen und Prozesskategorien](Themenbereich-Prozesse)
+- [Ziele-Management](Themenbereich-Ziele)
+- [Fähigkeiten, Erwartungen und Gefühle](Themenbereich-F%C3%A4higkeiten,-Erwartungen-und-Gef%C3%BChle)
+- [Feedbackgespräche](Themenbereich-Feedbackgespr%C3%A4che)
+- [Aktivitäten (Your Next Steps)](Aktivit%C3%A4ten-(Your-Next-Steps))
 - [RACI und Matrizen](RACI-und-Matrizen)
 
 ## Administration und Arbeiten mit yonesty
 
 - [Administration](Administration)
-- [Suche, Filter, Teilen und Export](Suche-Filter-Teilen-und-Export)
-- [YONA und KI-Unterstützung](YONA-und-KI-Unterstuetzung)
+- [Suche, Filter, Teilen und Export](Suche,-Filter,-Teilen-und-Export)
+- [YONA und KI-Unterstützung](Yona-‐-KI-Unterstützung)
 
 ## Hilfe
 
-- [Häufige Fragen](Haeufige-Fragen)
+- [Häufige Fragen](FAQ)
