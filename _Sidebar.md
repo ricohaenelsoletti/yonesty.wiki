@@ -8,7 +8,7 @@
 ## Produkt verstehen
 
 - [Kernmerkmale von yonesty verstehen](Kernmerkmale-von-yonesty-verstehen)
-- [Getting Started: Typische Startpfade](Getting-Started-Typische-Startpfade)
+- [Getting Started: Typische Startpfade](Getting-Started:-Typische-Startpfade)
 - [Starte mit deiner Rolle und typischen Use Cases](Starte-mit-deiner-Rolle-und-typischen-Use-Cases)
 - [Wichtige Begriffe](Wichtige-Begriffe)
 - [Überblick: Welche Rolle übernimmt welche Aufgaben?](Ueberblick-Welche-Rolle-uebernimmt-welche-Aufgaben)
